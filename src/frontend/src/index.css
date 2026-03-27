@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Sage-green light palette */
+    --background: 0.945 0.018 142;
+    --foreground: 0.22 0.03 145;
+
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.03 145;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.03 145;
+
+    /* Deep forest green primary */
+    --primary: 0.44 0.068 145;
+    --primary-foreground: 0.985 0 0;
+
+    --secondary: 0.93 0.025 142;
+    --secondary-foreground: 0.44 0.068 145;
+
+    --muted: 0.93 0.015 142;
+    --muted-foreground: 0.52 0.04 145;
+
+    --accent: 0.88 0.035 142;
+    --accent-foreground: 0.35 0.06 145;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Amber warning */
+    --warning: 0.77 0.115 84;
+    --warning-foreground: 0.2 0.04 80;
+
+    /* Orange alert */
+    --orange: 0.67 0.135 60;
+    --orange-foreground: 0.985 0 0;
+
+    --border: 0.88 0.028 142;
+    --input: 0.88 0.028 142;
+    --ring: 0.44 0.068 145;
+
+    /* Header off-white */
+    --header: 0.97 0.005 95;
+    --header-foreground: 0.22 0.03 145;
+
+    /* Footer charcoal */
+    --footer: 0.27 0.012 252;
+    --footer-foreground: 0.85 0.01 250;
+
+    /* Charts */
+    --chart-1: 0.44 0.068 145;
+    --chart-2: 0.55 0.095 145;
+    --chart-3: 0.77 0.115 84;
+    --chart-4: 0.67 0.135 60;
+    --chart-5: 0.65 0.12 200;
+
+    --sidebar: 0.97 0.005 95;
+    --sidebar-foreground: 0.22 0.03 145;
+    --sidebar-primary: 0.44 0.068 145;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.93 0.025 142;
+    --sidebar-accent-foreground: 0.44 0.068 145;
+    --sidebar-border: 0.88 0.028 142;
+    --sidebar-ring: 0.44 0.068 145;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
